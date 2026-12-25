@@ -1,0 +1,5 @@
+zig-out/
+zig-out-win/
+.zig-cache/
+*_bak
+rlmsign_*.exe
